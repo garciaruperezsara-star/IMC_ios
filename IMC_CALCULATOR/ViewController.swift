@@ -83,5 +83,5 @@ class ViewController: UIViewController {
             resultType.text = "Extreamly obese"
         }
     }
-    
+    //coment for commit
 }
